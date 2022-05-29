@@ -1,0 +1,1 @@
+https://www.pdfdrive.com/an-intuitive-motion-based-input-model-for-mobile-devices-d3297292.html
